@@ -42,10 +42,6 @@
   <a href="http://wpa.qq.com/msgrd?v=3&uin=2962952929&site=qq&menu=yes">
     <img src="https://img.shields.io/badge/2766274062-4ab7f5?style=flat-square&logo=tencentqq" alt="QQ">
   </a>
-   
-  <a href="mailto:2766274062@qq.com">
-    <img src="https://img.shields.io/badge/-2766274062@qq.com-168de2?style=flat-square&logo=gmail&logoColor=white&labelColor=168de2" alt="E-Mail">
-  </a>
 </div>
 
 
