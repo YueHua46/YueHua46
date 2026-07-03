@@ -38,10 +38,6 @@
   <a href="#">
     <img src="https://img.shields.io/badge/YueHua46-3db6f1?style=flat-square&logo=Telegram&logoColor=2ca5e0" alt="Telegram">
   </a>
-   
-  <a href="http://wpa.qq.com/msgrd?v=3&uin=2962952929&site=qq&menu=yes">
-    <img src="https://img.shields.io/badge/2766274062-4ab7f5?style=flat-square&logo=tencentqq" alt="QQ">
-  </a>
 </div>
 
 
